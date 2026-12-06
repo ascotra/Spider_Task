@@ -1,0 +1,72 @@
+{
+  "topic": "Acme Bank",
+  "start": "2026-11-01",
+  "end": "2026-11-07",
+  "positive_pairs": [
+    [
+      "telegram:bulletin-alpha",
+      "x:bulletin-beta"
+    ],
+    [
+      "telegram:bulletin-alpha",
+      "telegram:bulletin-gamma"
+    ],
+    [
+      "telegram:bulletin-alpha",
+      "facebook:bulletin-delta"
+    ],
+    [
+      "telegram:bulletin-alpha",
+      "instagram:bulletin-epsilon"
+    ],
+    [
+      "telegram:bulletin-alpha",
+      "youtube:bulletin-zeta"
+    ],
+    [
+      "x:bulletin-beta",
+      "telegram:bulletin-gamma"
+    ],
+    [
+      "x:bulletin-beta",
+      "facebook:bulletin-delta"
+    ],
+    [
+      "x:bulletin-beta",
+      "instagram:bulletin-epsilon"
+    ],
+    [
+      "x:bulletin-beta",
+      "youtube:bulletin-zeta"
+    ],
+    [
+      "telegram:bulletin-gamma",
+      "facebook:bulletin-delta"
+    ],
+    [
+      "telegram:bulletin-gamma",
+      "instagram:bulletin-epsilon"
+    ],
+    [
+      "telegram:bulletin-gamma",
+      "youtube:bulletin-zeta"
+    ],
+    [
+      "facebook:bulletin-delta",
+      "instagram:bulletin-epsilon"
+    ],
+    [
+      "facebook:bulletin-delta",
+      "youtube:bulletin-zeta"
+    ],
+    [
+      "instagram:bulletin-epsilon",
+      "youtube:bulletin-zeta"
+    ],
+    [
+      "x:delayed-one",
+      "telegram:delayed-two"
+    ]
+  ],
+  "note": "Synthetic intentional campaign membership; wire-one/wire-two are independently republishing the same authorized press releases, not campaign members."
+}

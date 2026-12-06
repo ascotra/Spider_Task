@@ -1,0 +1,32 @@
+{
+  "dataset": "synthetic only, not real-world accuracy",
+  "posts": 35,
+  "accounts": 19,
+  "account_pairs": 171,
+  "tp": 15,
+  "fp": 1,
+  "fn": 1,
+  "tn": 154,
+  "precision": 0.9375,
+  "recall": 0.9375,
+  "f1": 0.9375,
+  "accuracy": 0.9883040935672515,
+  "false_positives": [
+    [
+      "telegram:wire-two",
+      "x:wire-one"
+    ]
+  ],
+  "false_negatives": [
+    [
+      "telegram:delayed-two",
+      "x:delayed-one"
+    ]
+  ],
+  "settings": {
+    "narrative_threshold": 0.38,
+    "similarity": 0.82,
+    "minutes": 5,
+    "min_events": 2
+  }
+}

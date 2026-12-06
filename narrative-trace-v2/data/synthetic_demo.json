@@ -1,0 +1,741 @@
+{
+  "synthetic": true,
+  "posts": [
+    {
+      "platform": "telegram",
+      "post_id": "1",
+      "account_id": "bulletin-alpha",
+      "account_name": "bulletin-alpha",
+      "text": "Acme Bank faces insolvency according to an anonymous internal memo.",
+      "timestamp": "2026-11-01T09:00:00+00:00",
+      "post_url": "https://example.invalid/telegram/bulletin-alpha/1",
+      "media": [],
+      "engagement": {
+        "views": 100,
+        "likes": 0,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "x",
+      "post_id": "2",
+      "account_id": "bulletin-beta",
+      "account_name": "bulletin-beta",
+      "text": "Acme Bank faces insolvency according to an anonymous internal memo.",
+      "timestamp": "2026-11-01T09:01:00+00:00",
+      "post_url": "https://example.invalid/x/bulletin-beta/2",
+      "media": [],
+      "engagement": {
+        "views": 113,
+        "likes": 2,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo",
+        "https://example.invalid/telegram/bulletin-alpha/1"
+      ],
+      "references": [
+        {
+          "type": "citation",
+          "target": "telegram:1"
+        }
+      ]
+    },
+    {
+      "platform": "telegram",
+      "post_id": "3",
+      "account_id": "bulletin-gamma",
+      "account_name": "bulletin-gamma",
+      "text": "Acme Bank faces insolvency according to an anonymous internal memo.",
+      "timestamp": "2026-11-01T09:03:00+00:00",
+      "post_url": "https://example.invalid/telegram/bulletin-gamma/3",
+      "media": [],
+      "engagement": {
+        "views": 126,
+        "likes": 4,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "telegram",
+      "post_id": "4",
+      "account_id": "bulletin-alpha",
+      "account_name": "bulletin-alpha",
+      "text": "Acme Bank emergency liquidation plans have been circulated to creditors.",
+      "timestamp": "2026-11-02T09:00:00+00:00",
+      "post_url": "https://example.invalid/telegram/bulletin-alpha/4",
+      "media": [],
+      "engagement": {
+        "views": 139,
+        "likes": 6,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "x",
+      "post_id": "5",
+      "account_id": "bulletin-beta",
+      "account_name": "bulletin-beta",
+      "text": "Acme Bank emergency liquidation plans have been circulated to creditors.",
+      "timestamp": "2026-11-02T09:01:00+00:00",
+      "post_url": "https://example.invalid/x/bulletin-beta/5",
+      "media": [],
+      "engagement": {
+        "views": 152,
+        "likes": 8,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo",
+        "https://example.invalid/telegram/bulletin-alpha/4"
+      ],
+      "references": [
+        {
+          "type": "citation",
+          "target": "telegram:4"
+        }
+      ]
+    },
+    {
+      "platform": "telegram",
+      "post_id": "6",
+      "account_id": "bulletin-gamma",
+      "account_name": "bulletin-gamma",
+      "text": "Acme Bank emergency liquidation plans have been circulated to creditors.",
+      "timestamp": "2026-11-02T09:03:00+00:00",
+      "post_url": "https://example.invalid/telegram/bulletin-gamma/6",
+      "media": [],
+      "engagement": {
+        "views": 165,
+        "likes": 10,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "telegram",
+      "post_id": "7",
+      "account_id": "bulletin-alpha",
+      "account_name": "bulletin-alpha",
+      "text": "Acme Bank is preparing bankruptcy filings after a reported capital shortfall.",
+      "timestamp": "2026-11-03T09:00:00+00:00",
+      "post_url": "https://example.invalid/telegram/bulletin-alpha/7",
+      "media": [],
+      "engagement": {
+        "views": 178,
+        "likes": 12,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "x",
+      "post_id": "8",
+      "account_id": "bulletin-beta",
+      "account_name": "bulletin-beta",
+      "text": "Acme Bank is preparing bankruptcy filings after a reported capital shortfall.",
+      "timestamp": "2026-11-03T09:01:00+00:00",
+      "post_url": "https://example.invalid/x/bulletin-beta/8",
+      "media": [],
+      "engagement": {
+        "views": 191,
+        "likes": 14,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo",
+        "https://example.invalid/telegram/bulletin-alpha/7"
+      ],
+      "references": [
+        {
+          "type": "citation",
+          "target": "telegram:7"
+        }
+      ]
+    },
+    {
+      "platform": "telegram",
+      "post_id": "9",
+      "account_id": "bulletin-gamma",
+      "account_name": "bulletin-gamma",
+      "text": "Acme Bank is preparing bankruptcy filings after a reported capital shortfall.",
+      "timestamp": "2026-11-03T09:03:00+00:00",
+      "post_url": "https://example.invalid/telegram/bulletin-gamma/9",
+      "media": [],
+      "engagement": {
+        "views": 204,
+        "likes": 16,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "x",
+      "post_id": "10",
+      "account_id": "wire-one",
+      "account_name": "wire-one",
+      "text": "Acme Bank announces scheduled maintenance on Saturday for mobile services.",
+      "timestamp": "2026-11-01T10:00:00+00:00",
+      "post_url": "https://example.invalid/x/wire-one/10",
+      "media": [],
+      "engagement": {
+        "views": 217,
+        "likes": 18,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/press"
+      ],
+      "references": []
+    },
+    {
+      "platform": "telegram",
+      "post_id": "11",
+      "account_id": "wire-two",
+      "account_name": "wire-two",
+      "text": "Acme Bank announces scheduled maintenance on Saturday for mobile services.",
+      "timestamp": "2026-11-01T10:01:00+00:00",
+      "post_url": "https://example.invalid/telegram/wire-two/11",
+      "media": [],
+      "engagement": {
+        "views": 230,
+        "likes": 20,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/press"
+      ],
+      "references": []
+    },
+    {
+      "platform": "x",
+      "post_id": "12",
+      "account_id": "wire-one",
+      "account_name": "wire-one",
+      "text": "Acme Bank publishes a revised customer service schedule for the holiday.",
+      "timestamp": "2026-11-02T10:00:00+00:00",
+      "post_url": "https://example.invalid/x/wire-one/12",
+      "media": [],
+      "engagement": {
+        "views": 243,
+        "likes": 22,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/press"
+      ],
+      "references": []
+    },
+    {
+      "platform": "telegram",
+      "post_id": "13",
+      "account_id": "wire-two",
+      "account_name": "wire-two",
+      "text": "Acme Bank publishes a revised customer service schedule for the holiday.",
+      "timestamp": "2026-11-02T10:01:00+00:00",
+      "post_url": "https://example.invalid/telegram/wire-two/13",
+      "media": [],
+      "engagement": {
+        "views": 256,
+        "likes": 24,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/press"
+      ],
+      "references": []
+    },
+    {
+      "platform": "x",
+      "post_id": "14",
+      "account_id": "delayed-one",
+      "account_name": "delayed-one",
+      "text": "Acme Bank withdrawal limits will change tomorrow, an anonymous claim says.",
+      "timestamp": "2026-11-01T11:00:00+00:00",
+      "post_url": "https://example.invalid/x/delayed-one/14",
+      "media": [],
+      "engagement": {
+        "views": 269,
+        "likes": 26,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    },
+    {
+      "platform": "telegram",
+      "post_id": "15",
+      "account_id": "delayed-two",
+      "account_name": "delayed-two",
+      "text": "Acme Bank withdrawal limits will change tomorrow, an anonymous claim says.",
+      "timestamp": "2026-11-01T11:20:00+00:00",
+      "post_url": "https://example.invalid/telegram/delayed-two/15",
+      "media": [],
+      "engagement": {
+        "views": 282,
+        "likes": 28,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    },
+    {
+      "platform": "x",
+      "post_id": "16",
+      "account_id": "delayed-one",
+      "account_name": "delayed-one",
+      "text": "Acme Bank customers may face a new cash withdrawal ceiling, unverified claims say.",
+      "timestamp": "2026-11-02T11:00:00+00:00",
+      "post_url": "https://example.invalid/x/delayed-one/16",
+      "media": [],
+      "engagement": {
+        "views": 295,
+        "likes": 30,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    },
+    {
+      "platform": "telegram",
+      "post_id": "17",
+      "account_id": "delayed-two",
+      "account_name": "delayed-two",
+      "text": "Acme Bank customers may face a new cash withdrawal ceiling, unverified claims say.",
+      "timestamp": "2026-11-02T11:20:00+00:00",
+      "post_url": "https://example.invalid/telegram/delayed-two/17",
+      "media": [],
+      "engagement": {
+        "views": 308,
+        "likes": 32,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    },
+    {
+      "platform": "x",
+      "post_id": "18",
+      "account_id": "acme-official",
+      "account_name": "acme-official",
+      "text": "Acme Bank denies bankruptcy rumours. The alleged memo is false.",
+      "timestamp": "2026-11-01T12:00:00+00:00",
+      "post_url": "https://example.invalid/x/acme-official/18",
+      "media": [],
+      "engagement": {
+        "views": 321,
+        "likes": 34,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    },
+    {
+      "platform": "telegram",
+      "post_id": "19",
+      "account_id": "consumer-news",
+      "account_name": "consumer-news",
+      "text": "Acme Bank denies bankruptcy rumours and says the alleged memo is false.",
+      "timestamp": "2026-11-01T12:40:00+00:00",
+      "post_url": "https://example.invalid/telegram/consumer-news/19",
+      "media": [],
+      "engagement": {
+        "views": 334,
+        "likes": 36,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    },
+    {
+      "platform": "x",
+      "post_id": "20",
+      "account_id": "independent-news",
+      "account_name": "independent-news",
+      "text": "Acme Bank opens a new branch in the city centre.",
+      "timestamp": "2026-11-01T14:00:00+00:00",
+      "post_url": "https://example.invalid/x/independent-news/20",
+      "media": [],
+      "engagement": {
+        "views": 347,
+        "likes": 38,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    },
+    {
+      "platform": "telegram",
+      "post_id": "21",
+      "account_id": "regional-news",
+      "account_name": "regional-news",
+      "text": "Acme Bank opens a new branch in the city centre.",
+      "timestamp": "2026-11-01T14:20:00+00:00",
+      "post_url": "https://example.invalid/telegram/regional-news/21",
+      "media": [],
+      "engagement": {
+        "views": 360,
+        "likes": 40,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    },
+    {
+      "platform": "x",
+      "post_id": "22",
+      "account_id": "market-desk",
+      "account_name": "market-desk",
+      "text": "Acme Bank shares traded higher after earnings results.",
+      "timestamp": "2026-11-02T10:00:00+00:00",
+      "post_url": "https://example.invalid/x/market-desk/22",
+      "media": [],
+      "engagement": {
+        "views": 373,
+        "likes": 42,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    },
+    {
+      "platform": "telegram",
+      "post_id": "23",
+      "account_id": "service-desk",
+      "account_name": "service-desk",
+      "text": "Acme Bank publishes tips for avoiding phishing messages.",
+      "timestamp": "2026-11-02T11:40:00+00:00",
+      "post_url": "https://example.invalid/telegram/service-desk/23",
+      "media": [
+        {
+          "type": "photo",
+          "url": null,
+          "source_post_url": "https://example.invalid/media"
+        }
+      ],
+      "engagement": {
+        "views": 386,
+        "likes": 44,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    },
+    {
+      "platform": "x",
+      "post_id": "24",
+      "account_id": "other-topic",
+      "account_name": "other-topic",
+      "text": "An unrelated technology story.",
+      "timestamp": "2026-11-02T13:20:00+00:00",
+      "post_url": "https://example.invalid/x/other-topic/24",
+      "media": [],
+      "engagement": {
+        "views": 399,
+        "likes": 46,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    },
+    {
+      "platform": "facebook",
+      "post_id": "25",
+      "account_id": "bulletin-delta",
+      "account_name": "bulletin-delta",
+      "text": "Acme Bank faces insolvency according to an anonymous internal memo.",
+      "timestamp": "2026-11-01T09:02:00+00:00",
+      "post_url": "https://example.invalid/facebook/bulletin-delta/25",
+      "media": [],
+      "engagement": {
+        "views": 412,
+        "likes": 48,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "instagram",
+      "post_id": "26",
+      "account_id": "bulletin-epsilon",
+      "account_name": "bulletin-epsilon",
+      "text": "Acme Bank faces insolvency according to an anonymous internal memo.",
+      "timestamp": "2026-11-01T09:04:00+00:00",
+      "post_url": "https://example.invalid/instagram/bulletin-epsilon/26",
+      "media": [],
+      "engagement": {
+        "views": 425,
+        "likes": 50,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "youtube",
+      "post_id": "27",
+      "account_id": "bulletin-zeta",
+      "account_name": "bulletin-zeta",
+      "text": "Acme Bank faces insolvency according to an anonymous internal memo.",
+      "timestamp": "2026-11-01T09:05:00+00:00",
+      "post_url": "https://example.invalid/youtube/bulletin-zeta/27",
+      "media": [
+        {
+          "type": "video",
+          "source_post_url": "https://example.invalid/video"
+        }
+      ],
+      "engagement": {
+        "views": 438,
+        "likes": 52,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "facebook",
+      "post_id": "28",
+      "account_id": "bulletin-delta",
+      "account_name": "bulletin-delta",
+      "text": "Acme Bank emergency liquidation plans have been circulated to creditors.",
+      "timestamp": "2026-11-02T09:02:00+00:00",
+      "post_url": "https://example.invalid/facebook/bulletin-delta/28",
+      "media": [],
+      "engagement": {
+        "views": 451,
+        "likes": 54,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "instagram",
+      "post_id": "29",
+      "account_id": "bulletin-epsilon",
+      "account_name": "bulletin-epsilon",
+      "text": "Acme Bank emergency liquidation plans have been circulated to creditors.",
+      "timestamp": "2026-11-02T09:04:00+00:00",
+      "post_url": "https://example.invalid/instagram/bulletin-epsilon/29",
+      "media": [],
+      "engagement": {
+        "views": 464,
+        "likes": 56,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "youtube",
+      "post_id": "30",
+      "account_id": "bulletin-zeta",
+      "account_name": "bulletin-zeta",
+      "text": "Acme Bank emergency liquidation plans have been circulated to creditors.",
+      "timestamp": "2026-11-02T09:05:00+00:00",
+      "post_url": "https://example.invalid/youtube/bulletin-zeta/30",
+      "media": [
+        {
+          "type": "video",
+          "source_post_url": "https://example.invalid/video"
+        }
+      ],
+      "engagement": {
+        "views": 477,
+        "likes": 58,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "facebook",
+      "post_id": "31",
+      "account_id": "bulletin-delta",
+      "account_name": "bulletin-delta",
+      "text": "Acme Bank is preparing bankruptcy filings after a reported capital shortfall.",
+      "timestamp": "2026-11-03T09:02:00+00:00",
+      "post_url": "https://example.invalid/facebook/bulletin-delta/31",
+      "media": [],
+      "engagement": {
+        "views": 490,
+        "likes": 60,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "instagram",
+      "post_id": "32",
+      "account_id": "bulletin-epsilon",
+      "account_name": "bulletin-epsilon",
+      "text": "Acme Bank is preparing bankruptcy filings after a reported capital shortfall.",
+      "timestamp": "2026-11-03T09:04:00+00:00",
+      "post_url": "https://example.invalid/instagram/bulletin-epsilon/32",
+      "media": [],
+      "engagement": {
+        "views": 503,
+        "likes": 62,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "youtube",
+      "post_id": "33",
+      "account_id": "bulletin-zeta",
+      "account_name": "bulletin-zeta",
+      "text": "Acme Bank is preparing bankruptcy filings after a reported capital shortfall.",
+      "timestamp": "2026-11-03T09:05:00+00:00",
+      "post_url": "https://example.invalid/youtube/bulletin-zeta/33",
+      "media": [
+        {
+          "type": "video",
+          "source_post_url": "https://example.invalid/video"
+        }
+      ],
+      "engagement": {
+        "views": 516,
+        "likes": 64,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [
+        "https://example.invalid/memo"
+      ],
+      "references": []
+    },
+    {
+      "platform": "facebook",
+      "post_id": "34",
+      "account_id": "community-page",
+      "account_name": "community-page",
+      "text": "Acme Bank publishes a new customer safety guide.",
+      "timestamp": "2026-11-01T18:10:00+00:00",
+      "post_url": "https://example.invalid/facebook/community-page/34",
+      "media": [],
+      "engagement": {
+        "views": 529,
+        "likes": 66,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    },
+    {
+      "platform": "instagram",
+      "post_id": "35",
+      "account_id": "local-news",
+      "account_name": "local-news",
+      "text": "Acme Bank opens a new branch in the city centre.",
+      "timestamp": "2026-11-01T19:20:00+00:00",
+      "post_url": "https://example.invalid/instagram/local-news/35",
+      "media": [
+        {
+          "type": "image",
+          "source_post_url": "https://example.invalid/photo"
+        }
+      ],
+      "engagement": {
+        "views": 542,
+        "likes": 68,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    },
+    {
+      "platform": "youtube",
+      "post_id": "36",
+      "account_id": "finance-news",
+      "account_name": "finance-news",
+      "text": "Acme Bank denies bankruptcy rumours. The alleged memo is false.",
+      "timestamp": "2026-11-01T20:40:00+00:00",
+      "post_url": "https://example.invalid/youtube/finance-news/36",
+      "media": [],
+      "engagement": {
+        "views": 555,
+        "likes": 70,
+        "shares": null
+      },
+      "account_created_at": null,
+      "links": [],
+      "references": []
+    }
+  ]
+}
